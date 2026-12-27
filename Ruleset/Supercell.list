@@ -84,3 +84,54 @@ DOMAIN-KEYWORD,boombeach
 DOMAIN-KEYWORD,haydaygame
 DOMAIN-KEYWORD,squadbusters
 DOMAIN-KEYWORD,clashmini
+
+# ========================================
+# Supercell Extended Rules
+# Version: 1.1.0
+# Updated: 2026-12-27
+# Optional shared third-party services
+# ========================================
+
+# 客户支持
+DOMAIN,api.helpshift.com
+
+# 隐私授权管理
+DOMAIN,api.usercentrics.eu
+
+# 崩溃及错误上报
+DOMAIN,o315582.ingest.sentry.io
+
+# AppsFlyer
+DOMAIN,att.launches.appsflyersdk.com
+DOMAIN-SUFFIX,skadsdk.appsflyersdk.com
+
+# Unity Ads
+DOMAIN,gateway.unityads.unity3d.com
+DOMAIN,i-sdk.mediation.unity3d.com
+DOMAIN,o-sdk.mediation.unity3d.com
+DOMAIN,cdn.iads.unity3d.com
+DOMAIN,ae.iads.unity3d.com
+
+# AppLovin
+DOMAIN,ms.applovin.com
+DOMAIN,rt.applovin.com
+DOMAIN,sts.applovin.com
+DOMAIN,a4.applovin.com
+
+# Vungle
+DOMAIN,logs.ads.vungle.com
+DOMAIN,events.ads.vungle.com
+DOMAIN,adx.ads.vungle.com
+
+# Moloco
+DOMAIN,noti-us.adsmoloco.com
+
+# Advertising Services
+DOMAIN,odf.app-ads-services.com
+
+# Google Ads
+DOMAIN,googleads.g.doubleclick.net
+DOMAIN,pubads.g.doubleclick.net
+
+# Analytics
+DOMAIN,app-analytics-services-att.com
