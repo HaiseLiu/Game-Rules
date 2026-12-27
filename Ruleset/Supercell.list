@@ -155,3 +155,12 @@ DOMAIN,sdk.fra-02.braze.eu
 
 # Application Analytics
 DOMAIN,app-analytics-services.com
+
+
+# ========================================
+# Supercell V1.3
+# Updated: 2026-12-28
+# Game Traffic - TCP & UDP
+# ========================================
+
+DST-PORT,9339
