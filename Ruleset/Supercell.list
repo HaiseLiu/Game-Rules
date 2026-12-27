@@ -135,3 +135,23 @@ DOMAIN,pubads.g.doubleclick.net
 
 # Analytics
 DOMAIN,app-analytics-services-att.com
+
+
+# ========================================
+# Supercell Extended Rules
+# Version: 1.2.0
+# Updated: 2026-12-27
+# Clash of Clans
+# ========================================
+
+# Supercell 游戏内客服
+DOMAIN-SUFFIX,supercellsupport.com
+
+# Usercentrics 隐私授权
+DOMAIN,aggregator.service.usercentrics.eu
+
+# Braze 用户互动服务
+DOMAIN,sdk.fra-02.braze.eu
+
+# Application Analytics
+DOMAIN,app-analytics-services.com
