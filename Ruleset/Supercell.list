@@ -165,8 +165,3 @@ DOMAIN,app-analytics-services.com
 
 DST-PORT,9339
 
-# IP 出口检测
-DOMAIN-SUFFIX,ippure.com
-DOMAIN-SUFFIX,myip.ipip.net
-DOMAIN-SUFFIX,openstreetmap.org
-DOMAIN-KEYWORD,ipip
