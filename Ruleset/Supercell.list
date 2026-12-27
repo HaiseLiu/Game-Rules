@@ -1,0 +1,86 @@
+# NAME: Supercell
+# AUTHOR: HaiseLiu
+# VERSION: 1.0.0
+# UPDATED: 2026-12-27
+# PLATFORM: Shadowrocket
+# DESCRIPTION: Supercell International Games & Services
+
+# ========================================
+# Supercell - 核心服务
+# ========================================
+DOMAIN-SUFFIX,supercell.com
+DOMAIN-SUFFIX,supercell.net
+DOMAIN-SUFFIX,supercellgames.com
+DOMAIN-SUFFIX,supercellid.com
+DOMAIN-SUFFIX,supercellstore.com
+DOMAIN-SUFFIX,supercellcreators.com
+DOMAIN-SUFFIX,supr.cl
+DOMAIN-SUFFIX,seeurlpcl.com
+
+# ========================================
+# Clash of Clans - 部落冲突
+# ========================================
+DOMAIN-SUFFIX,clashofclans.com
+DOMAIN-SUFFIX,clash.com
+
+# ========================================
+# Clash Royale - 皇室战争
+# ========================================
+DOMAIN-SUFFIX,clashroyale.com
+DOMAIN-SUFFIX,clashroyaleapp.com
+
+# ========================================
+# Brawl Stars - 荒野乱斗
+# ========================================
+DOMAIN-SUFFIX,brawlstars.com
+DOMAIN-SUFFIX,brawlstarsgame.com
+
+# ========================================
+# Boom Beach - 海岛奇兵
+# ========================================
+DOMAIN-SUFFIX,boombeach.com
+DOMAIN-SUFFIX,boombeachgame.com
+
+# ========================================
+# Hay Day - 卡通农场
+# ========================================
+DOMAIN-SUFFIX,hayday.com
+DOMAIN-SUFFIX,haydaygame.com
+
+# ========================================
+# Squad Busters - 爆裂小队
+# ========================================
+DOMAIN-SUFFIX,squadbusters.com
+
+# ========================================
+# mo.co
+# ========================================
+DOMAIN-SUFFIX,mo.co
+
+# ========================================
+# Clash Mini - 迷你部落
+# ========================================
+DOMAIN-SUFFIX,clashmini.com
+
+# ========================================
+# Supercell - 客户支持
+# ========================================
+DOMAIN,supercell.helpshift.com
+DOMAIN,supercell.zendesk.com
+
+# ========================================
+# Supercell - 其他服务
+# ========================================
+DOMAIN-SUFFIX,gamesfirsthelsinki.com
+
+# ========================================
+# Supercell - 关键词补充匹配
+# ========================================
+DOMAIN-KEYWORD,supercell
+DOMAIN-KEYWORD,clashofclans
+DOMAIN-KEYWORD,clashroyale
+DOMAIN-KEYWORD,brawlstars
+DOMAIN-KEYWORD,boombeach
+DOMAIN-KEYWORD,haydaygame
+DOMAIN-KEYWORD,squadbusters
+DOMAIN-KEYWORD,clashmini
